@@ -12,6 +12,7 @@ vi.mock("@actions/core", async (importOriginal) => ({
 }));
 vi.mock("@actions/exec", () => ({ exec: vi.fn() }));
 vi.mock("../cli", () => ({ ensureHexCli: vi.fn() }));
+vi.mock("../subscription", () => ({ validateSubscription: vi.fn() }));
 vi.mock("../actions/comment", () => ({ commentOnPullRequest: vi.fn() }));
 
 beforeEach(() => {

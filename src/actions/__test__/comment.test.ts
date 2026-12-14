@@ -10,8 +10,8 @@ vi.mock("@actions/github", async (importOriginal) => {
 
 const envVars: ExpectedEnvVars = {
   baseUrl: "https://hex.tech",
-  owner: "hex-inc",
-  repo: "hex-inc",
+  owner: "step-security",
+  repo: "hex-action-context-toolkit",
   sha: "1234567890",
   branch: "main",
   token: "1234567890",
