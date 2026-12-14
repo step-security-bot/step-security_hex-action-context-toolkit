@@ -33,7 +33,7 @@ export const getExpectedEnvVars = (): ExpectedEnvVars => {
     );
   }
 
-  // Expected format: hex/action-context-toolkit
+  // Expected format: step-security/action-context-toolkit
   const ownerAndRepo = process.env["GITHUB_REPOSITORY"];
   const baseUrl = process.env["GITHUB_SERVER_URL"];
   const sha = process.env["GITHUB_SHA"];

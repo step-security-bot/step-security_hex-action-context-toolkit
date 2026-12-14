@@ -21,7 +21,7 @@ beforeEach(() => {
   vi.stubEnv("INPUT_COMMENT_ON_PR", "false");
   vi.stubEnv("HEX_CLI_LOGIN_TOKEN", "");
   vi.stubEnv("GITHUB_EVENT_NAME", "pull_request");
-  vi.stubEnv("GITHUB_REPOSITORY", "hex-inc/example");
+  vi.stubEnv("GITHUB_REPOSITORY", "step-security/example");
   vi.stubEnv("GITHUB_SERVER_URL", "https://github.com");
   vi.stubEnv("GITHUB_SHA", "test-sha");
   vi.stubEnv("GITHUB_HEAD_REF", "test-branch");
