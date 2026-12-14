@@ -1,0 +1,41 @@
+{
+  "name": "@step-security/action-context-toolkit",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Upload external context to Hex",
+  "homepage": "https://github.com/step-security/hex-action-context-toolkit#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/hex-action-context-toolkit.git"
+  },
+  "scripts": {
+    "test": "vitest",
+    "lint": "prettier --check \"src/**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "build": "esbuild src/main.ts --bundle --minify --outfile=dist/index.js --platform=node"
+  },
+  "author": "step-security",
+  "publisher": "step-security",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "esbuild": "^0.27.3",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "@actions/core": "^3.0.0",
+    "@actions/exec": "^1.1.1",
+    "@actions/github": "^9.0.0",
+    "axios": "^1.22.0"
+  },
+  "bugs": {
+    "url": "https://github.com/step-security/hex-action-context-toolkit/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
+  }
+}
