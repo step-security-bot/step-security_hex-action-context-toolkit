@@ -1,0 +1,25 @@
+name: Hex Context Toolkit
+author: step-security
+description: Upload external context to Hex
+inputs:
+  comment_on_pr:
+    description: |
+      If true, comments on GitHub pull requests with a link to the context preview. Requires a `GITHUB_TOKEN` environment variable with the pull-requests: write permission.
+    default: "false"
+  config_file:
+    description: Optional config file path. When omitted, the Hex CLI discovers hex_context.config.json, hex_context.config.yaml, or hex_context.config.yml.
+  token:
+    description: A token with write access to Hex
+    required: true
+  hex_url:
+    description: The URL of the Hex instance
+    default: https://app.hex.tech
+outputs:
+  preview_id:
+    description: The ID of the preview
+  preview_link:
+    description: The link to the preview
+
+runs:
+  using: node24
+  main: dist/index.js
